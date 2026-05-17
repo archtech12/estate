@@ -11,7 +11,8 @@ import {
   Filter,
   Map,
   ChevronDown,
-  ChevronUp
+  ChevronUp,
+  Mail
 } from 'lucide-react';
 import { propertyData } from './data/properties';
 
@@ -48,7 +49,7 @@ export default function KaruMararabaHomes() {
   });
 
   const handleWhatsAppClick = (property) => {
-    const phoneNumber = "2348030000000";
+    const phoneNumber = "2347063925919";
     const message = property 
       ? `Hello Nazifi Tech, I am highly interested in inspecting the ${property.title} at ${property.location} listed for ${property.price}. Please send me the inner pictures and video tour.`
       : `Hello Nazifi Tech, I am looking for a property in the Karu-Mararaba axis. Can you assist me?`;
@@ -115,7 +116,7 @@ export default function KaruMararabaHomes() {
                 <MessageCircle className="h-5 w-5" />
               </button>
               <a 
-                href="tel:+2348030000000" 
+                href="tel:+2347063925919" 
                 className="hidden md:flex items-center gap-2 bg-[#047857] hover:bg-emerald-800 text-white px-5 py-2.5 rounded-full font-medium transition-all shadow-sm hover:shadow-md"
               >
                 <Phone className="h-4 w-4" />
@@ -408,11 +409,18 @@ export default function KaruMararabaHomes() {
                 <MessageCircle className="h-5 w-5" />
               </button>
               <a 
-                href="tel:+2348030000000" 
+                href="tel:+2347063925919" 
                 className="bg-slate-800 hover:bg-slate-700 p-3.5 rounded-full text-emerald-400 transition-colors"
                 aria-label="Call Us"
               >
                 <Phone className="h-5 w-5" />
+              </a>
+              <a 
+                href="mailto:archtech1056@gmail.com" 
+                className="bg-slate-800 hover:bg-slate-700 p-3.5 rounded-full text-emerald-400 transition-colors"
+                aria-label="Email Us"
+              >
+                <Mail className="h-5 w-5" />
               </a>
             </div>
           </div>
